@@ -61,7 +61,7 @@ export const LINKS: Links = [
     HREF: "/blog",
   },
   {
-    TEXT: "Résumé",
+    TEXT: "Resume",
     HREF: RESUME_URL,
     NEW_TAB: true,
   },
